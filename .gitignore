@@ -1,0 +1,30 @@
+# Customer RVTools exports — never commit customer data
+*_updated.xlsx
+*_export*.xlsx
+*RVTools_export*.xlsx
+*Prod.xlsx
+*DR.xlsx
+
+# Output SPW files with real pricing
+*SPW*.xlsx
+*DBSS*.xlsx
+*RFP*.xlsx
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Temp files
+/tmp/
+*.tmp
+*.bak
+
+# macOS
+.DS_Store
+
+# Node (for MCP server installs)
+node_modules/
